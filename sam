@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Samruddhi Sachin Shingre | Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0; /* Light Pink Background */
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff5f9e, #ff85b3);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #ff4d94;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #fff0f5;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 6px rgba(255, 105, 180, 0.3);
+        }
+
+        h2 {
+            color: #cc0066;
+        }
+
+        footer {
+            background-color: #ff5f9e;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ff3385;
+            color: white;
+            padding: 10px 16px;
+            text-decoration: none;
+            border-radius: 20px;
+        }
+
+        .btn:hover {
+            background-color: #cc005f;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 22px;
+            }
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Samruddhi Sachin Shingre</h1>
+        <p>BSc IT Student | Web Developer</p>
+        <p>St. Arnold’s Night Degree College</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="section" id="about">
+            <h2>About Me</h2>
+            <p>
+                I am Samruddhi Sachin Shingre, a BSc IT student at St. Arnold’s Night Degree College.
+                I love creating beautiful, responsive websites using HTML, CSS, and basic JavaScript.
+            </p>
+        </div>
+
+        <div class="section" id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>Responsive Web Design</li>
+                <li>Basic JavaScript</li>
+                <li>Portfolio Website</li>
+            </ul>
+        </div>
+
+        <div class="section" id="projects">
+            <h2>Projects</h2>
+            <p>✔ Portfolio Website</p>
+            <p>✔ Responsive Landing Page</p>
+            <p>✔ Basic JavaScript Game</p>
+        </div>
+
+        <div class="section" id="contact">
+            <h2>Contact</h2>
+            <p>Email: yourmail@gmail.com</p>
+            <p>Phone: 9XXXXXXXXX</p>
+            <a href="#" class="btn">Download Resume</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Samruddhi Sachin Shingre | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
